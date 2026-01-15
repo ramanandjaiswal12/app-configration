@@ -1,6 +1,6 @@
 
 build:
   id: 222222222
-  version:21000.1.2.3
+  version: 21000.1.2.3
   name: "dev Git-Production-Build"
   type: "Git Development Build"
